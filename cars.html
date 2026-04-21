@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Car Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #333;
+        }
+        
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header h1 {
+            color: #ff6b35;
+            font-size: 2.5em;
+            text-align: center;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+        
+        .hero h2 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .cars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 50px 0;
+        }
+        
+        .car-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .car-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 107, 53, 0.3);
+        }
+        
+        .car-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            object-fit: cover;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .car-info {
+            padding: 20px;
+        }
+        
+        .car-info h3 {
+            color: #ff6b35;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+        
+        .car-info p {
+            color: #666;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+        
+        .price {
+            color: #ff6b35;
+            font-weight: bold;
+            font-size: 1.3em;
+            margin-top: 15px;
+        }
+        
+        button {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+        
+        button:hover {
+            background: #e55a2b;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏎️ PREMIUM CARS COLLECTION</h1>
+        </div>
+    </header>
+    
+    <div class="hero container">
+        <h2>Discover Luxury & Performance</h2>
+        <p>Explore our exclusive collection of premium automobiles</p>
+    </div>
+    
+    <div class="container">
+        <div class="cars-grid">
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&h=250&fit=crop" alt="Ferrari 488 GTB" class="car-image">
+                <div class="car-info">
+                    <h3>Ferrari 488 GTB</h3>
+                    <p><strong>Type:</strong> Sports Car</p>
+                    <p><strong>Engine:</strong> 3.9L Twin-Turbo V8</p>
+                    <p><strong>Power:</strong> 661 HP</p>
+                    <div class="price">$245,000</div>
+                    <button>View Details</button>
+                </div>
+            </div>
+            
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1567818735868-e71b99932e29?w=400&h=250&fit=crop" alt="Mercedes-Benz S-Class" class="car-image">
+                <div class="car-info">
+                    <h3>Mercedes-Benz S-Class</h3>
+                    <p><strong>Type:</strong> Luxury Sedan</p>
+                    <p><strong>Engine:</strong> 4.0L Turbocharged V8</p>
+                    <p><strong>Power:</strong> 503 HP</p>
+                    <div class="price">$180,000</div>
+                    <button>View Details</button>
+                </div>
+            </div>
+            
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1541348633827-055bc16cc830?w=400&h=250&fit=crop" alt="Tesla Model S Plaid" class="car-image">
+                <div class="car-info">
+                    <h3>Tesla Model S Plaid</h3>
+                    <p><strong>Type:</strong> Electric Sedan</p>
+                    <p><strong>Motor:</strong> Tri-Motor</p>
+                    <p><strong>Power:</strong> 1,020 HP</p>
+                    <div class="price">$135,000</div>
+                    <button>View Details</button>
+                </div>
+            </div>
+            
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=400&h=250&fit=crop" alt="Rolls-Royce Ghost" class="car-image">
+                <div class="car-info">
+                    <h3>Rolls-Royce Ghost</h3>
+                    <p><strong>Type:</strong> Ultra-Luxury</p>
+                    <p><strong>Engine:</strong> 6.75L Turbocharged V12</p>
+                    <p><strong>Power:</strong> 563 HP</p>
+                    <div class="price">$320,000</div>
+                    <button>View Details</button>
+                </div>
+            </div>
+            
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1566023967268-70ffd8c7b547?w=400&h=250&fit=crop" alt="Lamborghini Huracán" class="car-image">
+                <div class="car-info">
+                    <h3>Lamborghini Huracán</h3>
+                    <p><strong>Type:</strong> Super Sports</p>
+                    <p><strong>Engine:</strong> 5.2L V10</p>
+                    <p><strong>Power:</strong> 643 HP</p>
+                    <div class="price">$220,000</div>
+                    <button>View Details</button>
+                </div>
+            </div>
+            
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1549399542-7e3f8b83ad38?w=400&h=250&fit=crop" alt="BMW M5 Competition" class="car-image">
+                <div class="car-info">
+                    <h3>BMW M5 Competition</h3>
+                    <p><strong>Type:</strong> Performance Sedan</p>
+                    <p><strong>Engine:</strong> 4.4L Twin-Turbo V8</p>
+                    <p><strong>Power:</strong> 625 HP</p>
+                    <div class="price">$105,000</div>
+                    <button>View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 Premium Cars Collection. All rights reserved.</p>
+    </footer>
+</body>
+</html>
